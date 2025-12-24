@@ -1,0 +1,641 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="12" failed="4" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-25T00:43:41 IST" name="BrowserStackDemo E-Commerce Test Suite" finished-at="2025-12-25T00:48:08 IST" duration-ms="266243">
+    <groups>
+    </groups>
+    <test started-at="2025-12-25T00:43:41 IST" name="Chrome Tests" finished-at="2025-12-25T00:45:46 IST" duration-ms="125061">
+      <class name="com.bstack.tests.AddToCartTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.bstack.tests.AddToCartTest@2362f559]" started-at="2025-12-25T00:44:45 IST" name="setUp" finished-at="2025-12-25T00:44:50 IST" duration-ms="5701" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPagesAndLogin()[pri:0, instance:com.bstack.tests.AddToCartTest@2362f559]" started-at="2025-12-25T00:44:50 IST" name="initPagesAndLogin" finished-at="2025-12-25T00:44:51 IST" duration-ms="678" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPagesAndLogin -->
+        <test-method signature="addSingleItemToCartTest()[pri:1, instance:com.bstack.tests.AddToCartTest@2362f559]" started-at="2025-12-25T00:44:51 IST" name="addSingleItemToCartTest" finished-at="2025-12-25T00:44:52 IST" duration-ms="1014" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addSingleItemToCartTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bstack.tests.AddToCartTest@2362f559]" started-at="2025-12-25T00:44:52 IST" name="tearDown" finished-at="2025-12-25T00:44:52 IST" duration-ms="156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.bstack.tests.AddToCartTest@2362f559]" started-at="2025-12-25T00:44:52 IST" name="setUp" finished-at="2025-12-25T00:44:58 IST" duration-ms="5855" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPagesAndLogin()[pri:0, instance:com.bstack.tests.AddToCartTest@2362f559]" started-at="2025-12-25T00:44:58 IST" name="initPagesAndLogin" finished-at="2025-12-25T00:44:59 IST" duration-ms="725" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPagesAndLogin -->
+        <test-method signature="addMultipleItemsToCartTest()[pri:2, instance:com.bstack.tests.AddToCartTest@2362f559]" started-at="2025-12-25T00:44:59 IST" name="addMultipleItemsToCartTest" finished-at="2025-12-25T00:44:59 IST" duration-ms="519" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addMultipleItemsToCartTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bstack.tests.AddToCartTest@2362f559]" started-at="2025-12-25T00:44:59 IST" name="tearDown" finished-at="2025-12-25T00:44:59 IST" duration-ms="166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.bstack.tests.AddToCartTest@2362f559]" started-at="2025-12-25T00:44:59 IST" name="setUp" finished-at="2025-12-25T00:45:05 IST" duration-ms="5630" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPagesAndLogin()[pri:0, instance:com.bstack.tests.AddToCartTest@2362f559]" started-at="2025-12-25T00:45:05 IST" name="initPagesAndLogin" finished-at="2025-12-25T00:45:06 IST" duration-ms="661" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPagesAndLogin -->
+        <test-method signature="removeItemFromCartTest()[pri:3, instance:com.bstack.tests.AddToCartTest@2362f559]" started-at="2025-12-25T00:45:06 IST" name="removeItemFromCartTest" finished-at="2025-12-25T00:45:07 IST" duration-ms="917" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- removeItemFromCartTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bstack.tests.AddToCartTest@2362f559]" started-at="2025-12-25T00:45:07 IST" name="tearDown" finished-at="2025-12-25T00:45:07 IST" duration-ms="142" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.bstack.tests.AddToCartTest -->
+      <class name="com.bstack.tests.CheckOutTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.bstack.tests.CheckOutTest@587e5365]" started-at="2025-12-25T00:45:07 IST" name="setUp" finished-at="2025-12-25T00:45:08 IST" duration-ms="1275" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPagesAndLogin()[pri:0, instance:com.bstack.tests.CheckOutTest@587e5365]" started-at="2025-12-25T00:45:08 IST" name="initPagesAndLogin" finished-at="2025-12-25T00:45:12 IST" duration-ms="4410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPagesAndLogin -->
+        <test-method signature="placeOrderWithValidDetails()[pri:1, instance:com.bstack.tests.CheckOutTest@587e5365]" started-at="2025-12-25T00:45:12 IST" name="placeOrderWithValidDetails" finished-at="2025-12-25T00:45:16 IST" duration-ms="3451" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- placeOrderWithValidDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bstack.tests.CheckOutTest@587e5365]" started-at="2025-12-25T00:45:16 IST" name="tearDown" finished-at="2025-12-25T00:45:16 IST" duration-ms="163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.bstack.tests.CheckOutTest@587e5365]" started-at="2025-12-25T00:45:16 IST" name="setUp" finished-at="2025-12-25T00:45:17 IST" duration-ms="1262" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPagesAndLogin()[pri:0, instance:com.bstack.tests.CheckOutTest@587e5365]" started-at="2025-12-25T00:45:17 IST" name="initPagesAndLogin" finished-at="2025-12-25T00:45:23 IST" duration-ms="5496" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPagesAndLogin -->
+        <test-method signature="checkoutWithoutItemsNegativeTest()[pri:2, instance:com.bstack.tests.CheckOutTest@587e5365]" started-at="2025-12-25T00:45:23 IST" name="checkoutWithoutItemsNegativeTest" finished-at="2025-12-25T00:45:46 IST" duration-ms="23452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutWithoutItemsNegativeTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bstack.tests.CheckOutTest@587e5365]" started-at="2025-12-25T00:45:46 IST" name="tearDown" finished-at="2025-12-25T00:45:46 IST" duration-ms="154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.bstack.tests.CheckOutTest -->
+      <class name="com.bstack.tests.LoginTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.bstack.tests.LoginTest@6989da5e]" started-at="2025-12-25T00:43:42 IST" name="setUp" finished-at="2025-12-25T00:43:47 IST" duration-ms="5659" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginTestCases(java.lang.String,java.lang.String)[pri:0, instance:com.bstack.tests.LoginTest@6989da5e]" started-at="2025-12-25T00:43:47 IST" name="loginTestCases" data-provider="LoginData" finished-at="2025-12-25T00:43:50 IST" duration-ms="2097" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[demouser]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testingisfun99]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTestCases -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bstack.tests.LoginTest@6989da5e]" started-at="2025-12-25T00:43:50 IST" name="tearDown" finished-at="2025-12-25T00:43:50 IST" duration-ms="166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.bstack.tests.LoginTest@6989da5e]" started-at="2025-12-25T00:43:50 IST" name="setUp" finished-at="2025-12-25T00:43:51 IST" duration-ms="1269" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginTestCases(java.lang.String,java.lang.String)[pri:0, instance:com.bstack.tests.LoginTest@6989da5e]" started-at="2025-12-25T00:43:51 IST" name="loginTestCases" data-provider="LoginData" finished-at="2025-12-25T00:44:16 IST" duration-ms="24565" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[  ]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[  ]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element located by By.xpath: //div[@id='username']//div[text()='  '] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\anita\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58971}, goog:processID: 3100, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58971/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed1ca511c678c5fe86b025543430fba5]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //div[@id='username']//div[text()='  '] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\anita\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58971}, goog:processID: 3100, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58971/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed1ca511c678c5fe86b025543430fba5
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at com.bstack.utils.WaitUtils.waitForVisibility(WaitUtils.java:22)
+at com.bstack.pages.LoginPage.login(LoginPage.java:35)
+at com.bstack.tests.LoginTest.loginTestCases(LoginTest.java:20)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTestCases -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bstack.tests.LoginTest@6989da5e]" started-at="2025-12-25T00:44:16 IST" name="tearDown" finished-at="2025-12-25T00:44:16 IST" duration-ms="403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.bstack.tests.LoginTest@6989da5e]" started-at="2025-12-25T00:44:16 IST" name="setUp" finished-at="2025-12-25T00:44:18 IST" duration-ms="1272" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginTestCases(java.lang.String,java.lang.String)[pri:0, instance:com.bstack.tests.LoginTest@6989da5e]" started-at="2025-12-25T00:44:18 IST" name="loginTestCases" data-provider="LoginData" finished-at="2025-12-25T00:44:44 IST" duration-ms="26697" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[demouser]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testing99]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element located by By.xpath: //div[@id='password']//div[text()='testing99'] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\anita\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59942}, goog:processID: 24224, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59942/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ba8b0b19824eb0fb9354c5cef7439729]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //div[@id='password']//div[text()='testing99'] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\anita\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59942}, goog:processID: 24224, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59942/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ba8b0b19824eb0fb9354c5cef7439729
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at com.bstack.utils.WaitUtils.waitForVisibility(WaitUtils.java:22)
+at com.bstack.pages.LoginPage.login(LoginPage.java:43)
+at com.bstack.tests.LoginTest.loginTestCases(LoginTest.java:20)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTestCases -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bstack.tests.LoginTest@6989da5e]" started-at="2025-12-25T00:44:44 IST" name="tearDown" finished-at="2025-12-25T00:44:45 IST" duration-ms="172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.bstack.tests.LoginTest -->
+    </test> <!-- Chrome Tests -->
+    <test started-at="2025-12-25T00:45:46 IST" name="Firefox Tests" finished-at="2025-12-25T00:48:08 IST" duration-ms="141153">
+      <class name="com.bstack.tests.AddToCartTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.bstack.tests.AddToCartTest@38e79ae3]" started-at="2025-12-25T00:46:54 IST" name="setUp" finished-at="2025-12-25T00:47:01 IST" duration-ms="7291" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPagesAndLogin()[pri:0, instance:com.bstack.tests.AddToCartTest@38e79ae3]" started-at="2025-12-25T00:47:01 IST" name="initPagesAndLogin" finished-at="2025-12-25T00:47:02 IST" duration-ms="772" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPagesAndLogin -->
+        <test-method signature="addSingleItemToCartTest()[pri:1, instance:com.bstack.tests.AddToCartTest@38e79ae3]" started-at="2025-12-25T00:47:02 IST" name="addSingleItemToCartTest" finished-at="2025-12-25T00:47:03 IST" duration-ms="798" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addSingleItemToCartTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bstack.tests.AddToCartTest@38e79ae3]" started-at="2025-12-25T00:47:03 IST" name="tearDown" finished-at="2025-12-25T00:47:03 IST" duration-ms="692" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.bstack.tests.AddToCartTest@38e79ae3]" started-at="2025-12-25T00:47:03 IST" name="setUp" finished-at="2025-12-25T00:47:11 IST" duration-ms="7429" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPagesAndLogin()[pri:0, instance:com.bstack.tests.AddToCartTest@38e79ae3]" started-at="2025-12-25T00:47:11 IST" name="initPagesAndLogin" finished-at="2025-12-25T00:47:11 IST" duration-ms="765" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPagesAndLogin -->
+        <test-method signature="addMultipleItemsToCartTest()[pri:2, instance:com.bstack.tests.AddToCartTest@38e79ae3]" started-at="2025-12-25T00:47:11 IST" name="addMultipleItemsToCartTest" finished-at="2025-12-25T00:47:12 IST" duration-ms="391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addMultipleItemsToCartTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bstack.tests.AddToCartTest@38e79ae3]" started-at="2025-12-25T00:47:12 IST" name="tearDown" finished-at="2025-12-25T00:47:12 IST" duration-ms="610" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.bstack.tests.AddToCartTest@38e79ae3]" started-at="2025-12-25T00:47:12 IST" name="setUp" finished-at="2025-12-25T00:47:20 IST" duration-ms="7854" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPagesAndLogin()[pri:0, instance:com.bstack.tests.AddToCartTest@38e79ae3]" started-at="2025-12-25T00:47:20 IST" name="initPagesAndLogin" finished-at="2025-12-25T00:47:21 IST" duration-ms="631" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPagesAndLogin -->
+        <test-method signature="removeItemFromCartTest()[pri:3, instance:com.bstack.tests.AddToCartTest@38e79ae3]" started-at="2025-12-25T00:47:21 IST" name="removeItemFromCartTest" finished-at="2025-12-25T00:47:21 IST" duration-ms="514" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- removeItemFromCartTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bstack.tests.AddToCartTest@38e79ae3]" started-at="2025-12-25T00:47:21 IST" name="tearDown" finished-at="2025-12-25T00:47:22 IST" duration-ms="612" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.bstack.tests.AddToCartTest -->
+      <class name="com.bstack.tests.CheckOutTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.bstack.tests.CheckOutTest@63070bab]" started-at="2025-12-25T00:47:22 IST" name="setUp" finished-at="2025-12-25T00:47:31 IST" duration-ms="8494" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPagesAndLogin()[pri:0, instance:com.bstack.tests.CheckOutTest@63070bab]" started-at="2025-12-25T00:47:31 IST" name="initPagesAndLogin" finished-at="2025-12-25T00:47:31 IST" duration-ms="612" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPagesAndLogin -->
+        <test-method signature="placeOrderWithValidDetails()[pri:1, instance:com.bstack.tests.CheckOutTest@63070bab]" started-at="2025-12-25T00:47:31 IST" name="placeOrderWithValidDetails" finished-at="2025-12-25T00:47:34 IST" duration-ms="3127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- placeOrderWithValidDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bstack.tests.CheckOutTest@63070bab]" started-at="2025-12-25T00:47:34 IST" name="tearDown" finished-at="2025-12-25T00:47:35 IST" duration-ms="606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.bstack.tests.CheckOutTest@63070bab]" started-at="2025-12-25T00:47:35 IST" name="setUp" finished-at="2025-12-25T00:47:43 IST" duration-ms="7956" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPagesAndLogin()[pri:0, instance:com.bstack.tests.CheckOutTest@63070bab]" started-at="2025-12-25T00:47:43 IST" name="initPagesAndLogin" finished-at="2025-12-25T00:47:44 IST" duration-ms="742" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPagesAndLogin -->
+        <test-method signature="checkoutWithoutItemsNegativeTest()[pri:2, instance:com.bstack.tests.CheckOutTest@63070bab]" started-at="2025-12-25T00:47:44 IST" name="checkoutWithoutItemsNegativeTest" finished-at="2025-12-25T00:48:07 IST" duration-ms="23321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutWithoutItemsNegativeTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bstack.tests.CheckOutTest@63070bab]" started-at="2025-12-25T00:48:07 IST" name="tearDown" finished-at="2025-12-25T00:48:08 IST" duration-ms="625" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.bstack.tests.CheckOutTest -->
+      <class name="com.bstack.tests.LoginTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.bstack.tests.LoginTest@6f45df59]" started-at="2025-12-25T00:45:46 IST" name="setUp" finished-at="2025-12-25T00:45:54 IST" duration-ms="7570" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginTestCases(java.lang.String,java.lang.String)[pri:0, instance:com.bstack.tests.LoginTest@6f45df59]" started-at="2025-12-25T00:45:54 IST" name="loginTestCases" data-provider="LoginData" finished-at="2025-12-25T00:45:56 IST" duration-ms="1826" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[demouser]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testingisfun99]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTestCases -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bstack.tests.LoginTest@6f45df59]" started-at="2025-12-25T00:45:56 IST" name="tearDown" finished-at="2025-12-25T00:45:56 IST" duration-ms="612" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.bstack.tests.LoginTest@6f45df59]" started-at="2025-12-25T00:45:56 IST" name="setUp" finished-at="2025-12-25T00:46:04 IST" duration-ms="7802" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginTestCases(java.lang.String,java.lang.String)[pri:0, instance:com.bstack.tests.LoginTest@6f45df59]" started-at="2025-12-25T00:46:04 IST" name="loginTestCases" data-provider="LoginData" finished-at="2025-12-25T00:46:25 IST" duration-ms="20499" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[  ]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[  ]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element located by By.xpath: //div[@id='username']//div[text()='  '] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 146.0.1, moz:accessibilityChecks: false, moz:buildID: 20251217121356, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 7772, moz:profile: C:\Users\anita\AppData\Loca..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: a81971e4-b8b8-439c-a856-c028d90db162]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //div[@id='username']//div[text()='  '] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 146.0.1, moz:accessibilityChecks: false, moz:buildID: 20251217121356, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 7772, moz:profile: C:\Users\anita\AppData\Loca..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: a81971e4-b8b8-439c-a856-c028d90db162
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at com.bstack.utils.WaitUtils.waitForVisibility(WaitUtils.java:22)
+at com.bstack.pages.LoginPage.login(LoginPage.java:35)
+at com.bstack.tests.LoginTest.loginTestCases(LoginTest.java:20)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTestCases -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bstack.tests.LoginTest@6f45df59]" started-at="2025-12-25T00:46:25 IST" name="tearDown" finished-at="2025-12-25T00:46:25 IST" duration-ms="605" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.bstack.tests.LoginTest@6f45df59]" started-at="2025-12-25T00:46:25 IST" name="setUp" finished-at="2025-12-25T00:46:33 IST" duration-ms="7161" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginTestCases(java.lang.String,java.lang.String)[pri:0, instance:com.bstack.tests.LoginTest@6f45df59]" started-at="2025-12-25T00:46:33 IST" name="loginTestCases" data-provider="LoginData" finished-at="2025-12-25T00:46:53 IST" duration-ms="20471" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[demouser]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testing99]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element located by By.xpath: //div[@id='password']//div[text()='testing99'] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 146.0.1, moz:accessibilityChecks: false, moz:buildID: 20251217121356, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 22108, moz:profile: C:\Users\anita\AppData\Loca..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: 4abc81cd-b77a-401f-a942-c56feaf9cfe7]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //div[@id='password']//div[text()='testing99'] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.33.0', revision: '2c6aaad03a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 146.0.1, moz:accessibilityChecks: false, moz:buildID: 20251217121356, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 22108, moz:profile: C:\Users\anita\AppData\Loca..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: 4abc81cd-b77a-401f-a942-c56feaf9cfe7
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at com.bstack.utils.WaitUtils.waitForVisibility(WaitUtils.java:22)
+at com.bstack.pages.LoginPage.login(LoginPage.java:43)
+at com.bstack.tests.LoginTest.loginTestCases(LoginTest.java:20)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTestCases -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.bstack.tests.LoginTest@6f45df59]" started-at="2025-12-25T00:46:53 IST" name="tearDown" finished-at="2025-12-25T00:46:54 IST" duration-ms="620" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.bstack.tests.LoginTest -->
+    </test> <!-- Firefox Tests -->
+  </suite> <!-- BrowserStackDemo E-Commerce Test Suite -->
+</testng-results>

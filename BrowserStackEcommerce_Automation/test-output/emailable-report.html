@@ -1,0 +1,84 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">BrowserStackDemo E-Commerce Test Suite</th></tr>
+<tr><td><a href="#t0">Chrome Tests</a></td><td class="num">6</td><td class="num">0</td><td class="num">0</td><td class="num attn">2</td><td class="num">125,061</td><td></td><td></td></tr>
+<tr class="stripe"><td><a href="#t1">Firefox Tests</a></td><td class="num">6</td><td class="num">0</td><td class="num">0</td><td class="num attn">2</td><td class="num">141,153</td><td></td><td></td></tr>
+<tr><th>Total</th><th class="num">12</th><th class="num">0</th><th class="num">0</th><th class="num attn">4</th><th class="num">266,214</th><th colspan="2"></th></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">BrowserStackDemo E-Commerce Test Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Chrome Tests &#8212; failed</th></tr><tr class="failedeven"><td rowspan="2">com.bstack.tests.LoginTest</td><td><a href="#m0">loginTestCases</a></td><td rowspan="2">1766603658015</td><td rowspan="2">26697</td></tr><tr class="failedeven"><td><a href="#m1">loginTestCases</a></td></tr><tr><th colspan="4">Chrome Tests &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">com.bstack.tests.AddToCartTest</td><td><a href="#m2">addMultipleItemsToCartTest</a></td><td rowspan="1">1766603699166</td><td rowspan="1">519</td></tr><tr class="passedeven"><td><a href="#m3">addSingleItemToCartTest</a></td><td rowspan="1">1766603691415</td><td rowspan="1">1014</td></tr><tr class="passedeven"><td><a href="#m4">removeItemFromCartTest</a></td><td rowspan="1">1766603706146</td><td rowspan="1">917</td></tr><tr class="passedodd"><td rowspan="2">com.bstack.tests.CheckOutTest</td><td><a href="#m5">checkoutWithoutItemsNegativeTest</a></td><td rowspan="1">1766603723266</td><td rowspan="1">23452</td></tr><tr class="passedodd"><td><a href="#m6">placeOrderWithValidDetails</a></td><td rowspan="1">1766603712892</td><td rowspan="1">3451</td></tr><tr class="passedeven"><td rowspan="1">com.bstack.tests.LoginTest</td><td><a href="#m7">loginTestCases</a></td><td rowspan="1">1766603627954</td><td rowspan="1">2097</td></tr></tbody>
+<tbody id="t1"><tr><th colspan="4">Firefox Tests &#8212; failed</th></tr><tr class="failedeven"><td rowspan="2">com.bstack.tests.LoginTest</td><td><a href="#m8">loginTestCases</a></td><td rowspan="2">1766603793057</td><td rowspan="2">20471</td></tr><tr class="failedeven"><td><a href="#m9">loginTestCases</a></td></tr><tr><th colspan="4">Firefox Tests &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">com.bstack.tests.AddToCartTest</td><td><a href="#m10">addMultipleItemsToCartTest</a></td><td rowspan="1">1766603831954</td><td rowspan="1">391</td></tr><tr class="passedeven"><td><a href="#m11">addSingleItemToCartTest</a></td><td rowspan="1">1766603822268</td><td rowspan="1">798</td></tr><tr class="passedeven"><td><a href="#m12">removeItemFromCartTest</a></td><td rowspan="1">1766603841442</td><td rowspan="1">514</td></tr><tr class="passedodd"><td rowspan="2">com.bstack.tests.CheckOutTest</td><td><a href="#m13">checkoutWithoutItemsNegativeTest</a></td><td rowspan="1">1766603864108</td><td rowspan="1">23321</td></tr><tr class="passedodd"><td><a href="#m14">placeOrderWithValidDetails</a></td><td rowspan="1">1766603851675</td><td rowspan="1">3127</td></tr><tr class="passedeven"><td rowspan="1">com.bstack.tests.LoginTest</td><td><a href="#m15">loginTestCases</a></td><td rowspan="1">1766603754495</td><td rowspan="1">1826</td></tr></tbody>
+</table>
+<h2>Chrome Tests</h2><h3 id="m0">com.bstack.tests.LoginTest#loginTestCases</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>demouser</td><td>testing99</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //div[@id=&apos;password&apos;]//div[text()=&apos;testing99&apos;] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.33.0&apos;, revision: &apos;2c6aaad03a&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\anita\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59942}, goog:processID: 24224, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59942/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ba8b0b19824eb0fb9354c5cef7439729
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.bstack.utils.WaitUtils.waitForVisibility(WaitUtils.java:22)
+	at com.bstack.pages.LoginPage.login(LoginPage.java:43)
+	at com.bstack.tests.LoginTest.loginTestCases(LoginTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.bstack.tests.LoginTest#loginTestCases</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>  </td><td>  </td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //div[@id=&apos;username&apos;]//div[text()=&apos;  &apos;] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.33.0&apos;, revision: &apos;2c6aaad03a&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\anita\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58971}, goog:processID: 3100, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58971/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed1ca511c678c5fe86b025543430fba5
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.bstack.utils.WaitUtils.waitForVisibility(WaitUtils.java:22)
+	at com.bstack.pages.LoginPage.login(LoginPage.java:35)
+	at com.bstack.tests.LoginTest.loginTestCases(LoginTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.bstack.tests.AddToCartTest#addMultipleItemsToCartTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.bstack.tests.AddToCartTest#addSingleItemToCartTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.bstack.tests.AddToCartTest#removeItemFromCartTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.bstack.tests.CheckOutTest#checkoutWithoutItemsNegativeTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.bstack.tests.CheckOutTest#placeOrderWithValidDetails</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.bstack.tests.LoginTest#loginTestCases</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>demouser</td><td>testingisfun99</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Firefox Tests</h2><h3 id="m8">com.bstack.tests.LoginTest#loginTestCases</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>demouser</td><td>testing99</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //div[@id=&apos;password&apos;]//div[text()=&apos;testing99&apos;] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.33.0&apos;, revision: &apos;2c6aaad03a&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 146.0.1, moz:accessibilityChecks: false, moz:buildID: 20251217121356, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 22108, moz:profile: C:\Users\anita\AppData\Loca..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: 4abc81cd-b77a-401f-a942-c56feaf9cfe7
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.bstack.utils.WaitUtils.waitForVisibility(WaitUtils.java:22)
+	at com.bstack.pages.LoginPage.login(LoginPage.java:43)
+	at com.bstack.tests.LoginTest.loginTestCases(LoginTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">com.bstack.tests.LoginTest#loginTestCases</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>  </td><td>  </td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //div[@id=&apos;username&apos;]//div[text()=&apos;  &apos;] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.33.0&apos;, revision: &apos;2c6aaad03a&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 146.0.1, moz:accessibilityChecks: false, moz:buildID: 20251217121356, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 7772, moz:profile: C:\Users\anita\AppData\Loca..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: a81971e4-b8b8-439c-a856-c028d90db162
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.bstack.utils.WaitUtils.waitForVisibility(WaitUtils.java:22)
+	at com.bstack.pages.LoginPage.login(LoginPage.java:35)
+	at com.bstack.tests.LoginTest.loginTestCases(LoginTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">com.bstack.tests.AddToCartTest#addMultipleItemsToCartTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m11">com.bstack.tests.AddToCartTest#addSingleItemToCartTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m12">com.bstack.tests.AddToCartTest#removeItemFromCartTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m13">com.bstack.tests.CheckOutTest#checkoutWithoutItemsNegativeTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m14">com.bstack.tests.CheckOutTest#placeOrderWithValidDetails</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m15">com.bstack.tests.LoginTest#loginTestCases</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>demouser</td><td>testingisfun99</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>
